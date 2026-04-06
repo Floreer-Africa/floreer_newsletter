@@ -397,6 +397,7 @@ def get_list_context(context=None):
 			"no_breadcrumbs": True,
 			"title": _("Newsletters"),
 			"filters": {"published": 1},
+			"list_template": "templates/includes/list/list.html",
 			"row_template": "email/doctype/newsletter/templates/newsletter_row.html",
 		}
 	)
